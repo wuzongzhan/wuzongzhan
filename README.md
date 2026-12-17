@@ -12,7 +12,7 @@ Semiconductor engineer and Ph.D. researcher by day, math educator by night.
 
 ## 數學教學
 
-- 國小到高二數學家教，專注段考重點整理、題庫與解題思維訓練
+- 國小到高三數學家教，專注段考重點整理、題庫與解題思維訓練
 - 個人教學網站：[wuzongzhan.github.io](https://wuzongzhan.github.io) — 單元重點、題庫練習、數感檢測
 - 正在製作 AI 教學影片與重點整理講義，把「為什麼這樣解」講清楚，而不只是給答案
 
