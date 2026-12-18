@@ -10,6 +10,23 @@ Semiconductor engineer and Ph.D. researcher by day, math educator by night.
 - Interests: power devices, device fabrication and characterization, process integration
 - Public notes and simulations: [semiconductor-device-notes](https://github.com/wuzongzhan/semiconductor-device-notes) — literature notes only; experimental data is not published here
 
+## Semiconductor Experience
+
+Contact: wzongzhan@gmail.com
+
+**Highlights**
+- **TSMC Fab 12B, ion implant equipment (3 yrs):** particles 20 → 5 and tool availability 80% → 85% on a new GeF₄ implant process
+- **Camtek, TSMC AP8 installation lead:** 15 AOI tools moved in and hooked up, 3 bought off, in 6 months
+- **Equipment to device:** implant, ALD, wet etch, lithography; AFM and 2D/3D AOI metrology; GaN MIS-HEMT research
+
+| Period | Role | Where |
+|---|---|---|
+| 2025.03 – 2025.09 | Customer Support Engineer | Camtek (AOI inspection equipment) |
+| 2024.01 – 2025.03 | Process Integration Engineer | NCKU Core Facility Center |
+| 2019.09 – 2022.09 | Ion Implant Equipment Engineer | TSMC Fab 12B |
+
+**Education:** Ph.D. program in Semiconductor Process, NCKU (in progress) · M.S. Biomedical Engineering, NCKU · B.S. Applied Mathematics, NCTU
+
 ## 數學教學
 
 - 國小到高三數學家教，專注段考重點整理、題庫與解題思維訓練
